@@ -117,4 +117,6 @@ Pending.
 
 ---
 
+![Application screenshot](./src/assets/images/screenshots/home.png)
+
 *This project is maintained for educational, experimental, and practical purposes.*
