@@ -13,7 +13,7 @@
   Notices widget
   ========================================= */
 .notices-widget {
-  --notices-radius: 6px;
+  --notices-radius: 10px;
   --notices-muted-color: #64748b;
   --notice-divider-color: #e9ecef;
   --notice-text-color: #263238;
